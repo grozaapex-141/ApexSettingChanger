@@ -1,0 +1,6 @@
+* text=auto
+*.cs text eol=lf
+*.bat text eol=crlf
+*.ttf binary
+*.ico binary
+tests/fixture/* -text
